@@ -157,10 +157,3 @@ src/
 - **sonner**: mockado nos testes que disparam toast para inspecionar chamadas.
 
 ---
-
-## 9. Decisões deixadas em aberto
-
-- **URL state dos filtros**: por simplicidade, filtros e busca vivem em `useState` na `DashboardPage`. URL state via `validateSearch` do TanStack Router seria o próximo passo (compartilhamento de link).
-- **MSW**: para integration tests mais "end-to-end" do dashboard, MSW seria ideal. Hoje, mocks via `vi.mock` cobrem a camada API.
-- **Acessibilidade**: foco visível, `aria-pressed`, `aria-sort`, `aria-invalid` e roles estão presentes nos elementos críticos. Auditoria com axe-core ficou fora do escopo.
-- **PWA / Service Worker**: fora do escopo.
